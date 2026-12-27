@@ -1,0 +1,19 @@
+<svg viewBox="0 0 1200 380" preserveAspectRatio="xMaxYMax slice" role="img" aria-label="A red extension cord. Its plug and socket face each other, not yet connected.">
+<rect y="306" width="1200" height="74" fill="var(--floor)"/>
+<g fill="none" stroke-linecap="round">
+<path id="c1" d="M-20 336C150 336 250 338 330 300C450 242 440 92 330 92C220 92 214 246 330 300" stroke="var(--cord)" stroke-width="18"/>
+<path d="M-20 331C150 331 248 333 326 295C440 240 432 88 330 88" stroke="var(--shine)" stroke-width="3.5"/>
+<path d="M322 296C420 344 520 350 566 270C596 214 574 170 640 170" stroke="var(--cord)" stroke-width="18"/>
+<path d="M326 293C420 338 514 344 561 268C590 212 570 165 640 165" stroke="var(--shine)" stroke-width="3.5"/>
+<path d="M1030 170C1110 170 1060 336 1140 336H1220" stroke="var(--cord)" stroke-width="18"/>
+<path d="M1030 165C1118 165 1066 331 1142 331H1220" stroke="var(--shine)" stroke-width="3.5"/>
+</g>
+<ellipse cx="722" cy="346" rx="92" ry="9" fill="var(--floor)"/><ellipse cx="962" cy="346" rx="92" ry="9" fill="var(--floor)"/>
+<g><rect x="786" y="140" width="54" height="13" rx="6" fill="var(--metal)"/><rect x="786" y="187" width="54" height="13" rx="6" fill="var(--metal)"/><rect x="788" y="142" width="48" height="4" rx="2" fill="#fff" opacity=".6"/><rect x="788" y="189" width="48" height="4" rx="2" fill="#fff" opacity=".6"/>
+<path d="M628 156H662C684 156 690 118 716 118H782Q792 118 792 128V212Q792 222 782 222H716C690 222 684 184 662 184H628Z" fill="var(--plug)"/>
+<path d="M662 159C688 159 692 124 716 124H782" fill="none" stroke="var(--plug2)" stroke-width="6" stroke-linecap="round"/>
+<path d="M640 156V184M651 156V184" stroke="var(--plug2)" stroke-width="4"/><path d="M728 146V194M742 146V194M756 146V194" stroke="var(--plug2)" stroke-width="5" stroke-linecap="round"/></g>
+<g><path d="M1048 156H1016C994 156 988 112 962 112H896Q884 112 884 124V216Q884 228 896 228H962C988 228 994 184 1016 184H1048Z" fill="var(--sock)"/>
+<path d="M884 204V216Q884 228 896 228H962C988 228 994 184 1016 184H1048V174H1012C988 174 982 206 958 206Z" fill="var(--sock2)"/>
+<rect x="884" y="139" width="42" height="15" rx="3" fill="var(--plug)"/><rect x="884" y="186" width="42" height="15" rx="3" fill="var(--plug)"/><path d="M1026 156V184M1037 156V184" stroke="var(--metal)" stroke-width="4"/></g>
+</svg>
