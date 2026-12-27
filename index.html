@@ -1,0 +1,21 @@
+---
+layout: default
+---
+{% assign latest = site.posts | first %}
+{% if latest %}
+<div id="latest"><a href="{{ latest.url | relative_url }}"><div><p class="meta">Latest · {% if latest.topic and latest.topic != '' %}{{ latest.topic | escape }} · {% endif %}{{ latest.date | date: "%-d %B %Y" }} · {% include mins.html text=latest.content %}</p><h2>{{ latest.title | escape }}</h2></div><p class="sum">{{ latest.description | escape }}</p></a></div>
+<div id="topics" role="group" aria-label="Filter by topic"></div>
+<div id="list">
+{% for post in site.posts %}<a class="row" href="{{ post.url | relative_url }}" data-topic="{{ post.topic | escape }}"{% if forloop.first %} hidden{% endif %}><p class="meta">{{ post.date | date: "%-d %B %Y" }}<br>{{ post.topic | escape }}</p><h3>{{ post.title | escape }}</h3><p class="sum">{{ post.description | escape }}</p></a>
+{% endfor %}</div>
+<script>
+{
+const rows=[...document.querySelectorAll('.row')],box=document.getElementById('topics');
+const all=[...new Set(rows.map(r=>r.dataset.topic).filter(Boolean))].sort();
+const show=t=>{document.getElementById('latest').hidden=!!t;rows.forEach((r,i)=>r.hidden=t?r.dataset.topic!==t:i===0);for(const b of box.children)b.setAttribute('aria-pressed',b.dataset.t===t)};
+if(all.length>1)for(const t of['',...all]){const b=document.createElement('button');b.dataset.t=t;b.textContent=t||'All topics';b.onclick=()=>show(t);b.setAttribute('aria-pressed',!t);box.append(b)}
+}
+</script>
+{% else %}
+<p class="note">Nothing published yet.</p>
+{% endif %}

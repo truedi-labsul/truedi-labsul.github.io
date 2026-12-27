@@ -1,0 +1,13 @@
+# Settings for the site builder. The blog name, tagline and other text are in _data/site.yml.
+permalink: /:title/
+future: true
+markdown: kramdown
+plugins:
+  - jekyll-sitemap
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: about }
+    values: { layout: page }
+exclude:
+  - README.md

@@ -1,0 +1,59 @@
+media:
+  input: assets/img
+  output: /assets/img
+content:
+  - name: posts
+    label: Posts
+    type: collection
+    path: _posts
+    filename: '{year}-{month}-{day}-{primary}.md'
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: description
+        label: Summary
+        description: One or two sentences, shown in the list of posts
+        type: text
+      - name: topic
+        label: Topic
+        type: string
+      - name: date
+        label: Date
+        type: date
+        required: true
+      - name: published
+        label: Show on the site
+        type: boolean
+        default: true
+      - name: body
+        label: Post
+        type: rich-text
+  - name: about
+    label: About page
+    type: file
+    path: about/index.md
+    fields:
+      - name: title
+        label: Title
+        type: string
+      - name: body
+        label: Text
+        type: rich-text
+  - name: site
+    label: Site details
+    type: file
+    path: _data/site.yml
+    fields:
+      - name: name
+        label: Blog name
+        type: string
+        required: true
+      - name: tagline
+        label: Tagline
+        type: text
+      - name: author
+        label: Your name
+        description: Shown at the foot of every page. Leave empty to stay unnamed.
+        type: string
