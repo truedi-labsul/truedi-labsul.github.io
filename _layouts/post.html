@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<article>
+<p class="meta" style="margin-bottom:12px">{% if page.topic and page.topic != '' %}{{ page.topic | escape }} · {% endif %}{{ page.date | date: "%-d %B %Y" }} · {% include mins.html text=content %}{% if page.sample %} · Sample post{% endif %}</p>
+<h1>{{ page.title | escape }}</h1>
+{% if page.description and page.description != '' %}<p class="sum">{{ page.description | escape }}</p>{% endif %}
+<div class="prose">
+{{ content }}
+</div>
+<div class="ends"><a href="{{ '/' | relative_url }}">All posts</a>{% if page.previous %}<a href="{{ page.previous.url | relative_url }}">Next: {{ page.previous.title | escape }}</a>{% endif %}</div>
+</article>

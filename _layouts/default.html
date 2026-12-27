@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.data.site.name | escape }}</title>
+<meta name="description" content="{% if page.description %}{{ page.description | strip_newlines | escape }}{% else %}{{ site.data.site.tagline | strip_newlines | escape }}{% endif %}">
+<meta property="og:title" content="{% if page.title %}{{ page.title | escape }}{% else %}{{ site.data.site.name | escape }}{% endif %}">
+<meta property="og:description" content="{% if page.description %}{{ page.description | strip_newlines | escape }}{% else %}{{ site.data.site.tagline | strip_newlines | escape }}{% endif %}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="icon" href="{{ '/assets/img/icon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="alternate" type="application/atom+xml" title="{{ site.data.site.name | escape }}" href="{{ '/feed.xml' | relative_url }}">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Rethink+Sans:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+<header><nav class="in" aria-label="Main">
+<a href="{{ '/' | relative_url }}">{{ site.data.site.name | escape }}</a>
+<a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Posts</a>
+<a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
+</nav></header>
+{% if page.url == '/' %}<section id="hero"><div class="in"><h1>{{ site.data.site.name | escape }}</h1>
+<p>{{ site.data.site.tagline | escape }}</p></div>
+{% include cord.svg %}</section>{% endif %}
+<main class="in">
+{{ content }}
+</main>
+<footer><div class="in"><p>{% if site.data.site.author and site.data.site.author != '' %}{{ site.data.site.author | escape }}{% else %}{{ site.data.site.name | escape }}{% endif %}</p><p><a href="{{ '/feed.xml' | relative_url }}">Follow by RSS</a></p></div></footer>
+</body>
+</html>
